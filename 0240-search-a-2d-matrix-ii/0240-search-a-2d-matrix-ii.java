@@ -5,10 +5,10 @@ class Solution {
         int row = 0;
         int col = n-1;
         while( row < m && col>=0){
-            int midval = matrix[row][col];
-            if(midval == target){
+            int val = matrix[row][col];
+            if(val == target){
                 return true;
-            }else if(midval<target){
+            }else if(val<target){
                 row++;
             }else{
                col--;
