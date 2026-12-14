@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sumitsidharth/LeetCode-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sumitsidharth/LeetCode-/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/sumitsidharth/LeetCode-/tree/master/0443-string-compression) |
+| [1844-replace-all-digits-with-characters](https://github.com/sumitsidharth/LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
 ## Array
 |  |
 | ------- |
