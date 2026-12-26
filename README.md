@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sumitsidharth/LeetCode-/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/sumitsidharth/LeetCode-/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/sumitsidharth/LeetCode-/tree/master/0263-ugly-number) |
+| [0412-fizz-buzz](https://github.com/sumitsidharth/LeetCode-/tree/master/0412-fizz-buzz) |
 ## String
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/sumitsidharth/LeetCode-/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/sumitsidharth/LeetCode-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sumitsidharth/LeetCode-/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/sumitsidharth/LeetCode-/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/sumitsidharth/LeetCode-/tree/master/0443-string-compression) |
 | [1844-replace-all-digits-with-characters](https://github.com/sumitsidharth/LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
 ## Array
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sumitsidharth/LeetCode-/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/sumitsidharth/LeetCode-/tree/master/0412-fizz-buzz) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
